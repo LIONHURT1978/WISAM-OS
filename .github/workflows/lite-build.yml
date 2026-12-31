@@ -33,6 +33,7 @@ jobs:
             --mirror-chroot https://deb.debian.org/debian \
             --mirror-binary https://deb.debian.org/debian \
             --security false \
+            --linux-packages none \
             --apt-recommends false \
             --debian-installer none \
             --bootappend-live "boot=live components quiet"
