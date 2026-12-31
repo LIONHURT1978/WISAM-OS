@@ -34,6 +34,7 @@ jobs:
             --mirror-binary https://deb.debian.org/debian \
             --security false \
             --linux-packages none \
+            --initsystem systemd \
             --apt-recommends false \
             --debian-installer none \
             --bootappend-live "boot=live components quiet"
