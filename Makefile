@@ -43,7 +43,6 @@ $(BUILD)/wisam-os.iso: $(BUILD)/kernel.elf limine.conf
 		-b limine-bios-cd.bin -no-emul-boot -boot-load-size 4 -boot-info-table \
 		--efi-boot limine-uefi-cd.bin -efi-boot-part --efi-boot-image --protective-msdos-label \
 		$(BUILD)/iso -o $@
-	$(LIMINE_DIR)/limine bios-install $@
 
 run: $(BUILD)/wisam-os.iso
 	qemu-system-x86_64 -m 512M -cdrom $(BUILD)/wisam-os.iso -boot d -serial stdio -no-reboot -no-shutdown
