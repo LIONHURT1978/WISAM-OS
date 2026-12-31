@@ -7,7 +7,7 @@ LD := x86_64-linux-gnu-ld
 CFLAGS := -std=gnu11 -O2 -Wall -Wextra -Werror \
 	-ffreestanding -fno-stack-protector -fno-pic -fno-pie \
 	-m64 -mno-red-zone -mcmodel=large -mno-mmx -mno-sse -mno-sse2 \
-	-I$(VENDOR)/limine-protocol
+	-I$(VENDOR)/limine-protocol/include
 
 LDFLAGS := -nostdlib -static -z max-page-size=0x1000 -T linker.ld
 
